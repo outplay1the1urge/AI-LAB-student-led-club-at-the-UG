@@ -1,1 +1,0 @@
-# AI-LAB-student-led-club-at-the-UG
